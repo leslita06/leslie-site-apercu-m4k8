@@ -1,0 +1,19 @@
+<!DOCTYPE html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex, nofollow"><title>Comparer les deux versions</title>
+<style>*{box-sizing:border-box;margin:0}html,body{height:100%;overflow:hidden;background:#121010}
+.barre{height:58px;display:flex;align-items:center;justify-content:center}
+.tg{display:flex;background:#3a3533;border-radius:11px;padding:4px;width:min(420px,calc(100% - 24px))}
+.tg button{flex:1;border:0;background:none;color:#FFFAF2;font:600 15px/1.2 system-ui,sans-serif;padding:11px 8px;border-radius:8px;cursor:pointer}
+.tg button[aria-pressed=true]{background:#FFFAF2;color:#121010}.tg button:focus-visible{outline:3px solid #F2CB7E}
+.vues{position:relative;height:calc(100% - 58px)}iframe{position:absolute;inset:0;width:100%;height:100%;border:0;background:#FFFAF2;visibility:hidden}iframe.on{visibility:visible}</style></head><body>
+<div class="barre"><div class="tg" role="group" aria-label="Version affichée"><button data-v="0" aria-pressed="false">Version initiale</button><button data-v="1" aria-pressed="true">Nouvelle version</button></div></div>
+<div class="vues"><iframe src="../initiale/" title="Version initiale"></iframe><iframe class="on" src="../v4/" title="Nouvelle version"></iframe></div>
+<script>
+const F=[...document.querySelectorAll('iframe')],B=[...document.querySelectorAll('button')];let c=1;
+// repere = derniere section commune passee en haut de l'ecran, pour rester au meme endroit d'une version a l'autre
+const S=['top','about','services','speaking','resources','contact'];
+const pos=(f,id)=>{const e=f.contentDocument.getElementById(id);return e?e.getBoundingClientRect().top+f.contentWindow.scrollY:null};
+function va(n){if(n===c)return;const a=F[c],b=F[n];try{const y=a.contentWindow.scrollY;let k=0;S.forEach((id,i)=>{const p=pos(a,id);if(p!==null&&p<=y+120)k=i});
+const p=pos(a,S[k]),q=pos(b,S[k]);if(p!==null&&q!==null)b.contentWindow.scrollTo({top:Math.max(0,q+y-p),behavior:'instant'})}catch(e){}
+a.className='';b.className='on';c=n;B.forEach((x,i)=>x.setAttribute('aria-pressed',i===n))}
+B.forEach((b,i)=>b.onclick=()=>va(i));
+</script></body></html>
