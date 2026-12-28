@@ -5,7 +5,7 @@ window.LESLIE_CONTENT = {
     nav: {
       about: "À propos",
       services: "Services",
-      speaking: "Speaking",
+      speaking: "Interventions",
       boutique: "Boutique",
       resources: "Ressources",
       contact: "Contact",
@@ -13,9 +13,9 @@ window.LESLIE_CONTENT = {
     },
     hero: {
       eyebrow: "",
-      title_lines: ["Je crée des startups", "et je mets l'IA", "au travail"],
+      title_lines: ["Je crée des startups", "propulsées par l'IA", ""],
       main: "en Afrique.",
-      lede: "Je connais ce métier de tous les côtés : j'ai lancé ma startup, j'ai grandi chez des géants de la tech, puis j'ai créé et financé beaucoup d'autres startups. Aujourd'hui, j'aide celles et ceux qui se lancent à aller plus vite.",
+      lede: "J'ai commencé comme fondatrice, puis j'ai fait grandir des startups à travers l'Afrique, dont des licornes. J'ai vu l'écart entre pays anglophones et francophones. Alors j'ai lancé un startup studio pour le combler, avec l'IA au cœur de ma méthode.",
       cta_primary: "Travailler avec moi",
       cta_secondary: "Voir mes services",
       role: "COO & co-fondatrice",
@@ -76,7 +76,7 @@ window.LESLIE_CONTENT = {
     speaking: {
       cartes: [{"t": "Speaker", "p": "Je prends la parole à votre événement : conférence, panel ou masterclass.", "s": "Je prépare chaque intervention pour votre public, en français ou en anglais.", "l": [["aix", "Rencontres Économiques d'Aix", "Aix-en-Provence, 2026"], ["scpo", "Sciences Po", "Programme pour entrepreneurs, 2025"]], "b": "M'inviter comme speaker"}, {"t": "Modératrice", "p": "J'anime vos panels, vos tables rondes et vos entretiens sur scène.", "s": "Je prépare les questions avec vous et je fais parler vos invités, en français ou en anglais.", "l": [["af", "Africa Forward", "Panel sur l'IA, Nairobi, 2026"], ["eu", "EU Regional Business Forum", "Table ronde startups et PME, Abidjan, 2026"]], "b": "Me demander d'animer"}, {"t": "Membre de jury", "o": "Jury", "p": "Je rejoins votre jury pour un concours, un prix ou un demo day.", "s": "Je vous aide à choisir les meilleures startups, en Afrique et ailleurs.", "l": [["cartier", "Cartier Women's Initiative", "2026"], ["etri", "Conférence EdTech UEMOA", "Cotonou, 2025"], ["hec", "HEC Challenge+ Afrique", "Abidjan, 2024"], ["mtn", "MTN Y'ello Startup", "Abidjan, 2022"]], "b": "M'inviter dans un jury"}, {"t": "Médias", "m": 1, "p": "Je réponds à vos questions à la télé, à la radio, en podcast ou dans la presse.", "s": "Startups, IA, fintech, levées de fonds, femmes dans la tech : en français ou en anglais.", "l": [], "b": "Me proposer une interview"}],
       eyebrow: "Speaker, modératrice, membre de jury",
-      ac: {"e": "Speaking", "h": "Sur scène et dans les médias.", "v": "Voir la vidéo", "vi": [["PodLab", "Mon parcours, sans filtre"], ["L’Investisseur Africain", "Abidjan, la Silicon Valley africaine ?"], ["TecPatri", "Comment on construit des startups"]], "o": [["Speaker", "Startups, levée de fonds, IA, femmes dans la tech : je partage ce que j’ai appris sur le terrain.", "M’inviter comme speaker", ["Salon de l’épargne, Abidjan", "Africa Venture Studio Summit, Nairobi"]], ["Modératrice", "Je connais les sujets, je prépare les questions avec vous et je fais parler vos invités.", "Me demander d’animer", ["Africa Forward, Nairobi", "EU Regional Business Forum, Abidjan"]], ["Membre de jury", "Je crée des startups : je sais reconnaître celles qui iront loin.", "M’inviter dans un jury", ["Conférence EdTech UEMOA, Cotonou", "MTN Y’ello Startup, Abidjan"]], ["Interviews", "La tech, les startups et l’IA en Afrique, expliquées simplement, en français ou en anglais.", "Me proposer une interview", []]]},
+      ac: {"e": "Interventions", "h": "Sur scène et dans les médias.", "v": "Voir la vidéo", "vi": [["PodLab", "Mon parcours, sans filtre"], ["L’Investisseur Africain", "Abidjan, la Silicon Valley africaine ?"], ["TecPatri", "Comment on construit des startups"]], "o": [["Speaker", "Startups, levée de fonds, IA, femmes dans la tech : je partage ce que j’ai appris sur le terrain.", "M’inviter comme speaker", ["Salon de l’épargne, Abidjan", "Africa Venture Studio Summit, Nairobi"]], ["Modératrice", "Je connais les sujets, je prépare les questions avec vous et je fais parler vos invités.", "Me demander d’animer", ["Africa Forward, Nairobi", "EU Regional Business Forum, Abidjan"]], ["Membre de jury", "Je crée des startups : je sais reconnaître celles qui iront loin.", "M’inviter dans un jury", ["Conférence EdTech UEMOA, Cotonou", "MTN Y’ello Startup, Abidjan"]], ["Interviews", "La tech, les startups et l’IA en Afrique, expliquées simplement, en français ou en anglais.", "Me proposer une interview", []]]},
       pg: {"im": "Sur scène, en images.", "h": "Où je suis intervenue.", "b": "Voir ma page Speaking", "r": [["Speaker", [["Rencontres Économiques d'Aix", "Aix-en-Provence, 2026"], ["Ivoire Tech Forum", "Abidjan, 2026"], ["Sciences Po", "Programme pour entrepreneurs, 2025"], ["Richesses d'Afrique", "Issy-les-Moulineaux, 2025"], ["Salon de l'épargne", "Abidjan, 2024"]]], ["Modératrice", [["Africa Forward", "Panel sur l'IA, Nairobi, 2026"], ["EU Regional Business Forum", "Startups et PME, Abidjan, 2026"], ["African Business Club", "Atelier retour en Afrique, 2025"], ["AfricArena", "Panel fintech, Abidjan, 2024"]]], ["Membre de jury", [["Cartier Women's Initiative", "2026"], ["Conférence EdTech UEMOA", "Cotonou, 2025"], ["HEC Challenge+ Afrique", "Abidjan, 2024"], ["MTN Y'ello Startup", "Abidjan, 2022"]]]], "sj": ["Quelques sujets de prédilection.", ["L'IA et son adoption dans les entreprises africaines", "Souveraineté numérique", "Levée de fonds en Afrique francophone", "Expansion dans plusieurs pays", "Startup studios", "Femmes dans la tech", "Fintech et mobile money", "Diaspora et retour en Afrique"], "Mettre en pause", "Relancer"], "vi": ["Mes interventions en vidéo.", [["TecPatri", "Comment on construit des startups"], ["L'Investisseur Africain", "Abidjan, la Silicon Valley africaine ?"], ["PodLab", "Mon parcours, sans filtre"]], "Voir la vidéo"], "og": ["Vous organisez, je m'occupe du reste.", [["En français ou en anglais", "Conférence, panel, masterclass ou jury."], ["Préparé pour votre public", "On s'appelle avant, et j'adapte le contenu."], ["Sur place ou en ligne", "Je suis à Abidjan, et je me déplace."]], "Vérifier mes disponibilités"], "me": ["À la télé, à la radio, en podcast.", [["Télévision", [["France 24", "Aux avant-postes, 2026", "https://www.france24.com/fr/%C3%A9missions/aux-avant-postes/20260728-l-afrique-dans-la-mondialisation-quels-atouts-%C3%A9conomiques-et-strat%C3%A9giques"], ["RTI", "RTI Money, 2023", "https://www.youtube.com/watch?v=3QaQ_Y5jZxQ"], ["Canal+", "Entretien", ""]]], ["Radio et podcasts", [["RFI", "8 milliards de voisins, 2026", "https://www.rfi.fr/fr/podcasts/8-milliards-de-voisins/20261118-entrepreneurs-quels-d%C3%A9fis-d-une-g%C3%A9n%C3%A9ration-%C3%A0-l-autre-sur-le-continent-africain"], ["Kalimanjaro", "Abidjan, capitale des licornes, 2023", "https://podcast.ausha.co/kalimanjaro-le-podcast-des-ambitieux/204-leslie-ossete"], ["Choose Your Mentor", "Des startups aux licornes, 2023", "https://podcasts.apple.com/fr/podcast/s4-ep-10-leslie-ossete-coo-cofounder-de-mstudio-1er/id1487862606?i=1000603057455"], ["HPCTALKS", "Conversation avec moi, 2023", "https://open.spotify.com/episode/0U76XCTUilNwzQiyQ7dX97"]]]], "Me proposer une interview", "Télé, radio, podcast ou presse écrite : je réponds à vos questions."]},
       title_lines: ["Sur scène.", "Sans prompteur."],
       lede: "Je parle, j'anime et je participe à des jurys, en Afrique et en Europe.",
@@ -165,7 +165,7 @@ window.LESLIE_CONTENT = {
         response: "48h ouvrées",
       },
     },
-    pied: {"t": "Je construis des startups en Afrique francophone, et je raconte ce que j'apprends en chemin.", "c": [["Navigation", [["À propos", "#about"], ["Services", "#services"], ["Speaking", "#speaking"], ["Contact", "#contact"]]], ["Ressources", [["Newsletter", "#newsletter"], ["Ebook gratuit", "#ebook"], ["mstudio.vc", "https://www.mstudio.vc/"]]]], "b": "© 2026 Leslie Ossété. Tous droits réservés.", "h": "Remonter en haut de la page"},
+    pied: {"t": "Je construis des startups en Afrique francophone, et je raconte ce que j'apprends en chemin.", "c": [["Navigation", [["À propos", "#about"], ["Services", "#services"], ["Interventions", "#speaking"], ["Contact", "#contact"]]], ["Ressources", [["Newsletter", "#newsletter"], ["Ebook gratuit", "#ebook"], ["mstudio.vc", "https://www.mstudio.vc/"]]]], "b": "© 2026 Leslie Ossété. Tous droits réservés.", "h": "Remonter en haut de la page"},
     footer: {
       tagline: "Co-fondatrice de Mstudio · Venture Builder · Opératrice de scale-up en Afrique francophone.",
       cols: [
@@ -190,9 +190,9 @@ window.LESLIE_CONTENT = {
     },
     hero: {
       eyebrow: "",
-      title_lines: ["I build startups", "and put AI", "to work"],
+      title_lines: ["I build startups", "powered by AI", ""],
       main: "in Africa.",
-      lede: "I know this job from every side: I launched my own startup, I grew inside tech giants, then I built and funded many more. Today, I help others move faster.",
+      lede: "I started out as a founder, then scaled startups across Africa, including unicorns. I saw the gap between English- and French-speaking countries. So I launched a startup studio to close it, with AI at the heart of how we build.",
       cta_primary: "Work with me",
       cta_secondary: "See my services",
       role: "COO & Co-founder",
